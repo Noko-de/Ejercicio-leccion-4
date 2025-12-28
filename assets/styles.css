@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.layout {
+    width: 80vw;
+    margin: 10px
+}
+.block1 {
+    border: 4px dotted orange;
+    width: 45%;
+    padding: 20px;
+    margin-bottom: 100px;
+    text-align: right;
+    color: green;
+}
+
+.block2 {
+    border: 3px solid blue;     
+    width: 45%;
+    margin-left: auto;
+    padding: 60px;
+    margin-bottom: 10px;
+}
+
+.block3 {
+    border: 4px solid black;
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: justify;
+    line-height: 2;
+}
+
+footer {
+    border-top: 4px solid violet;
+    
+    margin: 10px;
+    
+}
